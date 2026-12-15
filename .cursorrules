@@ -37,8 +37,8 @@ What to change and how
 Testing, linting and CI
 
 - Repo uses ShellCheck and shfmt. Run locally before commits:
-  - `shellcheck cli.sh scripts/*.sh rpi-scripts/*.sh`
-  - `shfmt -w cli.sh scripts/*.sh rpi-scripts/*.sh`
+  - `shellcheck rpi-scripts/*.sh rpi-scripts/scripts/*.sh`
+  - `shfmt -w rpi-scripts/*.sh rpi-scripts/scripts/*.sh`
 - Tests: simple Bash tests and `rpi-scripts/test_mcp_local.sh`. CI runs these on push.
 
 Conventions and patterns specific to this repo
@@ -84,8 +84,8 @@ What to change and how
 
 Testing, linting and CI
 - Repo uses ShellCheck and shfmt. Run locally before commits:
-  - `shellcheck cli.sh scripts/*.sh rpi-scripts/*.sh`
-  - `shfmt -w cli.sh scripts/*.sh rpi-scripts/*.sh`
+  - `shellcheck rpi-scripts/*.sh rpi-scripts/scripts/*.sh`
+  - `shfmt -w rpi-scripts/*.sh rpi-scripts/scripts/*.sh`
 - Tests: simple Bash tests and `rpi-scripts/test_mcp_local.sh`. CI runs these on push.
 
 Conventions and patterns specific to this repo
